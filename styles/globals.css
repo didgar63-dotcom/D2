@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { direction: rtl; }
+body { font-family: Vazirmatn, ui-sans-serif, system-ui; background: #0b1020; color: #e6e9f2; }
+
+.container { @apply max-w-5xl mx-auto px-4; }
+.card { @apply bg-card/80 border border-white/10 rounded-2xl p-5 shadow-glass; }
+.btn { @apply inline-flex items-center justify-center rounded-xl px-4 py-2 transition-colors; }
+.btn-primary { @apply bg-accent hover:bg-purple-700 text-white; }
+.input { @apply bg-white/5 border border-white/10 rounded-xl px-3 py-2 w-full; }
+.label { @apply block text-sm mb-1 text-white/80; }
+.kbd { @apply text-xs bg-white/10 rounded px-2 py-1; }
+.badge { @apply inline-flex items-center gap-1 text-xs bg-white/10 rounded-full px-3 py-1; }
